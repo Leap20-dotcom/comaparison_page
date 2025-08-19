@@ -1,45 +1,19 @@
 {
   "pages": {
-    "/layout": [
+    "/api/get-avg-package-source/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/layout.css",
-      "static/chunks/app/layout.js"
+      "static/chunks/app/api/get-avg-package-source/route.js"
     ],
-    "/page": [
+    "/api/get-breakeven-source/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/page.js"
-    ],
-    "/api/firebase-college-data/route": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/api/firebase-college-data/route.js"
+      "static/chunks/app/api/get-breakeven-source/route.js"
     ],
     "/api/get-comparison-metrics/route": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/api/get-comparison-metrics/route.js"
-    ],
-    "/api/get-usps-google/route": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/api/get-usps-google/route.js"
-    ],
-    "/api/get-roi/route": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/api/get-roi/route.js"
-    ],
-    "/api/get-fit-score/route": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/api/get-fit-score/route.js"
-    ],
-    "/_not-found/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/_not-found/page.js"
     ]
   }
 }

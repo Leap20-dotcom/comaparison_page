@@ -1,9 +1,5 @@
 {
-  "/api/firebase-college-data/route": "app/api/firebase-college-data/route.js",
   "/api/get-comparison-metrics/route": "app/api/get-comparison-metrics/route.js",
-  "/_not-found/page": "app/_not-found/page.js",
-  "/api/get-roi/route": "app/api/get-roi/route.js",
-  "/api/get-fit-score/route": "app/api/get-fit-score/route.js",
-  "/api/get-usps-google/route": "app/api/get-usps-google/route.js",
-  "/page": "app/page.js"
+  "/api/get-avg-package-source/route": "app/api/get-avg-package-source/route.js",
+  "/api/get-breakeven-source/route": "app/api/get-breakeven-source/route.js"
 }
